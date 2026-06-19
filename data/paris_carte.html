@@ -1,0 +1,1253 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_7df592c9794ceda5a3f4c05f9d50b137 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_7df592c9794ceda5a3f4c05f9d50b137" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_7df592c9794ceda5a3f4c05f9d50b137 = L.map(
+                "map_7df592c9794ceda5a3f4c05f9d50b137",
+                {
+                    center: [48.8534951, 2.3483915],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 13,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_c90d2551f1aaf1ceda68e4cf0568fcd8 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_c90d2551f1aaf1ceda68e4cf0568fcd8.addTo(map_7df592c9794ceda5a3f4c05f9d50b137);
+        
+    
+            var marker_6182479aac38fd03b5dc931dc899d801 = L.marker(
+                [48.8534951, 2.3483915],
+                {
+}
+            ).addTo(map_7df592c9794ceda5a3f4c05f9d50b137);
+        
+    
+            var icon_a6500c11e3b096f967aebf6a1300669d = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_7fb1e1118eb27612c07f37b73667c291 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5d8cb0ebf2558d47a0ce9b2c5abb11fa = $(`<div id="html_5d8cb0ebf2558d47a0ce9b2c5abb11fa" style="width: 100.0%; height: 100.0%;"><b>Paris</b></div>`)[0];
+                popup_7fb1e1118eb27612c07f37b73667c291.setContent(html_5d8cb0ebf2558d47a0ce9b2c5abb11fa);
+            
+        
+
+        marker_6182479aac38fd03b5dc931dc899d801.bindPopup(popup_7fb1e1118eb27612c07f37b73667c291)
+        ;
+
+        
+    
+    
+            marker_6182479aac38fd03b5dc931dc899d801.bindTooltip(
+                `<div>
+                     Paris
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_6182479aac38fd03b5dc931dc899d801.setIcon(icon_a6500c11e3b096f967aebf6a1300669d);
+            
+    
+            var marker_c41afe519d3a3d10833eb91d37392b96 = L.marker(
+                [48.8403064, 2.3155776],
+                {
+}
+            ).addTo(map_7df592c9794ceda5a3f4c05f9d50b137);
+        
+    
+            var icon_2f670988d1d8559ec05d82a17529ed0d = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "bed",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_630a2e2474885893ef27eb76a64ae084 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_fb0eae9bbe262893c3ff7c8254445506 = $(`<div id="html_fb0eae9bbe262893c3ff7c8254445506" style="width: 100.0%; height: 100.0%;"><b>Ibis</b><br>None etoiles - 80 euros/nuit</div>`)[0];
+                popup_630a2e2474885893ef27eb76a64ae084.setContent(html_fb0eae9bbe262893c3ff7c8254445506);
+            
+        
+
+        marker_c41afe519d3a3d10833eb91d37392b96.bindPopup(popup_630a2e2474885893ef27eb76a64ae084)
+        ;
+
+        
+    
+    
+            marker_c41afe519d3a3d10833eb91d37392b96.bindTooltip(
+                `<div>
+                     Ibis
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_c41afe519d3a3d10833eb91d37392b96.setIcon(icon_2f670988d1d8559ec05d82a17529ed0d);
+            
+    
+            var marker_1a61c744b9b7b86a2eb3f3ab69bab562 = L.marker(
+                [48.8611819, 2.3436118],
+                {
+}
+            ).addTo(map_7df592c9794ceda5a3f4c05f9d50b137);
+        
+    
+            var icon_ab3317528d056267cc073b68283eaad9 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "bed",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_9c14c289a8b2123a581a3567724f96ff = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4f46ace2f946263baf2359b9d9026a70 = $(`<div id="html_4f46ace2f946263baf2359b9d9026a70" style="width: 100.0%; height: 100.0%;"><b>Hôtel Saint-Honoré</b><br>3 etoiles - 110 euros/nuit</div>`)[0];
+                popup_9c14c289a8b2123a581a3567724f96ff.setContent(html_4f46ace2f946263baf2359b9d9026a70);
+            
+        
+
+        marker_1a61c744b9b7b86a2eb3f3ab69bab562.bindPopup(popup_9c14c289a8b2123a581a3567724f96ff)
+        ;
+
+        
+    
+    
+            marker_1a61c744b9b7b86a2eb3f3ab69bab562.bindTooltip(
+                `<div>
+                     Hôtel Saint-Honoré
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_1a61c744b9b7b86a2eb3f3ab69bab562.setIcon(icon_ab3317528d056267cc073b68283eaad9);
+            
+    
+            var marker_969e728cd14b83daeeaad078e0d52b43 = L.marker(
+                [48.8643588, 2.3362645],
+                {
+}
+            ).addTo(map_7df592c9794ceda5a3f4c05f9d50b137);
+        
+    
+            var icon_5e5e490870f2e867ea68c479056f417b = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "bed",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_b5a8e49618291594612186d551016c33 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b3740725017d5fae0e3e6391b121e864 = $(`<div id="html_b3740725017d5fae0e3e6391b121e864" style="width: 100.0%; height: 100.0%;"><b>Hôtel Montpensier</b><br>2 etoiles - 75 euros/nuit</div>`)[0];
+                popup_b5a8e49618291594612186d551016c33.setContent(html_b3740725017d5fae0e3e6391b121e864);
+            
+        
+
+        marker_969e728cd14b83daeeaad078e0d52b43.bindPopup(popup_b5a8e49618291594612186d551016c33)
+        ;
+
+        
+    
+    
+            marker_969e728cd14b83daeeaad078e0d52b43.bindTooltip(
+                `<div>
+                     Hôtel Montpensier
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_969e728cd14b83daeeaad078e0d52b43.setIcon(icon_5e5e490870f2e867ea68c479056f417b);
+            
+    
+            var marker_d2624ec0274c8e79833d960cd79ed62f = L.marker(
+                [48.8629098, 2.3381793],
+                {
+}
+            ).addTo(map_7df592c9794ceda5a3f4c05f9d50b137);
+        
+    
+            var icon_0b8804caed7fe042d6cbefeef3a78352 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "bed",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_f2f74cac279e4c86712fbf464e5cfa0f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0c7a57b848c3e070e2c81513508738b4 = $(`<div id="html_0c7a57b848c3e070e2c81513508738b4" style="width: 100.0%; height: 100.0%;"><b>Hôtel Louvre Bon Enfants</b><br>3 etoiles - 110 euros/nuit</div>`)[0];
+                popup_f2f74cac279e4c86712fbf464e5cfa0f.setContent(html_0c7a57b848c3e070e2c81513508738b4);
+            
+        
+
+        marker_d2624ec0274c8e79833d960cd79ed62f.bindPopup(popup_f2f74cac279e4c86712fbf464e5cfa0f)
+        ;
+
+        
+    
+    
+            marker_d2624ec0274c8e79833d960cd79ed62f.bindTooltip(
+                `<div>
+                     Hôtel Louvre Bon Enfants
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_d2624ec0274c8e79833d960cd79ed62f.setIcon(icon_0b8804caed7fe042d6cbefeef3a78352);
+            
+    
+            var marker_5e91abe6e033d08c93a04eed3f693876 = L.marker(
+                [48.8662827, 2.3280089],
+                {
+}
+            ).addTo(map_7df592c9794ceda5a3f4c05f9d50b137);
+        
+    
+            var icon_d93ad18ca97144dc0286ddb9a1dbb9c9 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "bed",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_08da028d93c56d8d4d47697961a27908 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_21b66818a77b4406ed065765d6b53f01 = $(`<div id="html_21b66818a77b4406ed065765d6b53f01" style="width: 100.0%; height: 100.0%;"><b>Hôtel Costes</b><br>None etoiles - 80 euros/nuit</div>`)[0];
+                popup_08da028d93c56d8d4d47697961a27908.setContent(html_21b66818a77b4406ed065765d6b53f01);
+            
+        
+
+        marker_5e91abe6e033d08c93a04eed3f693876.bindPopup(popup_08da028d93c56d8d4d47697961a27908)
+        ;
+
+        
+    
+    
+            marker_5e91abe6e033d08c93a04eed3f693876.bindTooltip(
+                `<div>
+                     Hôtel Costes
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_5e91abe6e033d08c93a04eed3f693876.setIcon(icon_d93ad18ca97144dc0286ddb9a1dbb9c9);
+            
+    
+            var marker_e213fd58c70ae2f31919ff8536fbeb8f = L.marker(
+                [48.8298353, 2.3228662],
+                {
+}
+            ).addTo(map_7df592c9794ceda5a3f4c05f9d50b137);
+        
+    
+            var icon_da8b22674880b077d6b8dc46dd455360 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "cutlery",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_e75b588a726c2e16aed95a3cafc51b6f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ff90b69fee237e311d7404911b4c4579 = $(`<div id="html_ff90b69fee237e311d7404911b4c4579" style="width: 100.0%; height: 100.0%;"><b>The Village Terrazza</b><br>restaurant - 25 euros</div>`)[0];
+                popup_e75b588a726c2e16aed95a3cafc51b6f.setContent(html_ff90b69fee237e311d7404911b4c4579);
+            
+        
+
+        marker_e213fd58c70ae2f31919ff8536fbeb8f.bindPopup(popup_e75b588a726c2e16aed95a3cafc51b6f)
+        ;
+
+        
+    
+    
+            marker_e213fd58c70ae2f31919ff8536fbeb8f.bindTooltip(
+                `<div>
+                     The Village Terrazza
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_e213fd58c70ae2f31919ff8536fbeb8f.setIcon(icon_da8b22674880b077d6b8dc46dd455360);
+            
+    
+            var marker_9c32e13fc4f54db1692388927f0076ba = L.marker(
+                [48.8319911, 2.3245334],
+                {
+}
+            ).addTo(map_7df592c9794ceda5a3f4c05f9d50b137);
+        
+    
+            var icon_0af57e0dee7fb98b12758f9fd3a1a0cf = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "cutlery",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_7f9752608ed36534bfea522fc89c51d2 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_620457d48b05f73da4a56cd9986b8e14 = $(`<div id="html_620457d48b05f73da4a56cd9986b8e14" style="width: 100.0%; height: 100.0%;"><b>Le Severo</b><br>restaurant - 25 euros</div>`)[0];
+                popup_7f9752608ed36534bfea522fc89c51d2.setContent(html_620457d48b05f73da4a56cd9986b8e14);
+            
+        
+
+        marker_9c32e13fc4f54db1692388927f0076ba.bindPopup(popup_7f9752608ed36534bfea522fc89c51d2)
+        ;
+
+        
+    
+    
+            marker_9c32e13fc4f54db1692388927f0076ba.bindTooltip(
+                `<div>
+                     Le Severo
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_9c32e13fc4f54db1692388927f0076ba.setIcon(icon_0af57e0dee7fb98b12758f9fd3a1a0cf);
+            
+    
+            var marker_798340c7a5915fa7f9205a180d5e64de = L.marker(
+                [48.8618492, 2.3434997],
+                {
+}
+            ).addTo(map_7df592c9794ceda5a3f4c05f9d50b137);
+        
+    
+            var icon_bcb32e7d0316a1faf26587876f4373ca = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "cutlery",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_f4794567d98754669b313f8afb793211 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7f1d70706e9f5f1016d4ef9f54d26040 = $(`<div id="html_7f1d70706e9f5f1016d4ef9f54d26040" style="width: 100.0%; height: 100.0%;"><b>Uno</b><br>restaurant - 25 euros</div>`)[0];
+                popup_f4794567d98754669b313f8afb793211.setContent(html_7f1d70706e9f5f1016d4ef9f54d26040);
+            
+        
+
+        marker_798340c7a5915fa7f9205a180d5e64de.bindPopup(popup_f4794567d98754669b313f8afb793211)
+        ;
+
+        
+    
+    
+            marker_798340c7a5915fa7f9205a180d5e64de.bindTooltip(
+                `<div>
+                     Uno
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_798340c7a5915fa7f9205a180d5e64de.setIcon(icon_bcb32e7d0316a1faf26587876f4373ca);
+            
+    
+            var marker_f832045c4ce6adda10ccd620e56b88ae = L.marker(
+                [48.8672925, 2.3255509],
+                {
+}
+            ).addTo(map_7df592c9794ceda5a3f4c05f9d50b137);
+        
+    
+            var icon_63aa6bb24e35ce50c3bc2582b1d6a112 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "cutlery",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_989125a92cc50d8e27518ef8105549ba = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0390af0cb4ce928359a9a562f214b49b = $(`<div id="html_0390af0cb4ce928359a9a562f214b49b" style="width: 100.0%; height: 100.0%;"><b>La Crypte Polska</b><br>restaurant - 25 euros</div>`)[0];
+                popup_989125a92cc50d8e27518ef8105549ba.setContent(html_0390af0cb4ce928359a9a562f214b49b);
+            
+        
+
+        marker_f832045c4ce6adda10ccd620e56b88ae.bindPopup(popup_989125a92cc50d8e27518ef8105549ba)
+        ;
+
+        
+    
+    
+            marker_f832045c4ce6adda10ccd620e56b88ae.bindTooltip(
+                `<div>
+                     La Crypte Polska
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_f832045c4ce6adda10ccd620e56b88ae.setIcon(icon_63aa6bb24e35ce50c3bc2582b1d6a112);
+            
+    
+            var marker_0636f15f3a8e586175d5c5e9b8d020fb = L.marker(
+                [48.8616428, 2.3359304],
+                {
+}
+            ).addTo(map_7df592c9794ceda5a3f4c05f9d50b137);
+        
+    
+            var icon_42ed0c22694e54897fc2cc8d59080547 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "cutlery",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_b71554d5494da53af97de9e3d416b990 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e02cce533786dd26d84ffa284ba7624f = $(`<div id="html_e02cce533786dd26d84ffa284ba7624f" style="width: 100.0%; height: 100.0%;"><b>Le Café Marly</b><br>cafe - 8 euros</div>`)[0];
+                popup_b71554d5494da53af97de9e3d416b990.setContent(html_e02cce533786dd26d84ffa284ba7624f);
+            
+        
+
+        marker_0636f15f3a8e586175d5c5e9b8d020fb.bindPopup(popup_b71554d5494da53af97de9e3d416b990)
+        ;
+
+        
+    
+    
+            marker_0636f15f3a8e586175d5c5e9b8d020fb.bindTooltip(
+                `<div>
+                     Le Café Marly
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_0636f15f3a8e586175d5c5e9b8d020fb.setIcon(icon_42ed0c22694e54897fc2cc8d59080547);
+            
+    
+            var marker_0aa7616a972f4bbef980354b25c8adc0 = L.marker(
+                [48.865893, 2.3372573],
+                {
+}
+            ).addTo(map_7df592c9794ceda5a3f4c05f9d50b137);
+        
+    
+            var icon_7c5f0ddb81c62b702e11512b53affa5c = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "cutlery",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_0e1d5906379e1d484d1d9ae9391b0fc3 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f2321c99754bd4de102006495fe868f2 = $(`<div id="html_f2321c99754bd4de102006495fe868f2" style="width: 100.0%; height: 100.0%;"><b>Mystery Cuisine</b><br>restaurant - 25 euros</div>`)[0];
+                popup_0e1d5906379e1d484d1d9ae9391b0fc3.setContent(html_f2321c99754bd4de102006495fe868f2);
+            
+        
+
+        marker_0aa7616a972f4bbef980354b25c8adc0.bindPopup(popup_0e1d5906379e1d484d1d9ae9391b0fc3)
+        ;
+
+        
+    
+    
+            marker_0aa7616a972f4bbef980354b25c8adc0.bindTooltip(
+                `<div>
+                     Mystery Cuisine
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_0aa7616a972f4bbef980354b25c8adc0.setIcon(icon_7c5f0ddb81c62b702e11512b53affa5c);
+            
+    
+            var marker_974536a7f84ca8efafb96debaa9af810 = L.marker(
+                [48.8615239, 2.3440891],
+                {
+}
+            ).addTo(map_7df592c9794ceda5a3f4c05f9d50b137);
+        
+    
+            var icon_277a749ff62da1865e2381aca68d3a10 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "cutlery",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_58f6ee8ad8b4a80ed0040d4500b077b6 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7c511956708562eca10004d1839402fb = $(`<div id="html_7c511956708562eca10004d1839402fb" style="width: 100.0%; height: 100.0%;"><b>Chez Denise</b><br>restaurant - 25 euros</div>`)[0];
+                popup_58f6ee8ad8b4a80ed0040d4500b077b6.setContent(html_7c511956708562eca10004d1839402fb);
+            
+        
+
+        marker_974536a7f84ca8efafb96debaa9af810.bindPopup(popup_58f6ee8ad8b4a80ed0040d4500b077b6)
+        ;
+
+        
+    
+    
+            marker_974536a7f84ca8efafb96debaa9af810.bindTooltip(
+                `<div>
+                     Chez Denise
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_974536a7f84ca8efafb96debaa9af810.setIcon(icon_277a749ff62da1865e2381aca68d3a10);
+            
+    
+            var marker_6d5f25ff4c599a4233dd1590a9975f64 = L.marker(
+                [48.8586437, 2.3458501],
+                {
+}
+            ).addTo(map_7df592c9794ceda5a3f4c05f9d50b137);
+        
+    
+            var icon_46268162ca917f8830a1cbd6de24a18e = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "cutlery",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_2223ef93b8695f80b8b9719dd3e51a58 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_26db84c8e5943eb183053d5953d5c37c = $(`<div id="html_26db84c8e5943eb183053d5953d5c37c" style="width: 100.0%; height: 100.0%;"><b>La Robe et le Palais</b><br>restaurant - 25 euros</div>`)[0];
+                popup_2223ef93b8695f80b8b9719dd3e51a58.setContent(html_26db84c8e5943eb183053d5953d5c37c);
+            
+        
+
+        marker_6d5f25ff4c599a4233dd1590a9975f64.bindPopup(popup_2223ef93b8695f80b8b9719dd3e51a58)
+        ;
+
+        
+    
+    
+            marker_6d5f25ff4c599a4233dd1590a9975f64.bindTooltip(
+                `<div>
+                     La Robe et le Palais
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_6d5f25ff4c599a4233dd1590a9975f64.setIcon(icon_46268162ca917f8830a1cbd6de24a18e);
+            
+    
+            var marker_39d99e9509252e64469a9b7f3e022327 = L.marker(
+                [48.8664042, 2.3380601],
+                {
+}
+            ).addTo(map_7df592c9794ceda5a3f4c05f9d50b137);
+        
+    
+            var icon_7dd39383bea61c6fa274a35b8fed28af = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "cutlery",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_c26c8abe2499ed13fdc3b52bf3ee84cf = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e7f1a6df27cbe379313763ae7c97338b = $(`<div id="html_e7f1a6df27cbe379313763ae7c97338b" style="width: 100.0%; height: 100.0%;"><b>Macéo</b><br>restaurant - 25 euros</div>`)[0];
+                popup_c26c8abe2499ed13fdc3b52bf3ee84cf.setContent(html_e7f1a6df27cbe379313763ae7c97338b);
+            
+        
+
+        marker_39d99e9509252e64469a9b7f3e022327.bindPopup(popup_c26c8abe2499ed13fdc3b52bf3ee84cf)
+        ;
+
+        
+    
+    
+            marker_39d99e9509252e64469a9b7f3e022327.bindTooltip(
+                `<div>
+                     Macéo
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_39d99e9509252e64469a9b7f3e022327.setIcon(icon_7dd39383bea61c6fa274a35b8fed28af);
+            
+    
+            var marker_7da4e84ef6d175f4078e1d8784d09b8c = L.marker(
+                [48.8572887, 2.3660498],
+                {
+}
+            ).addTo(map_7df592c9794ceda5a3f4c05f9d50b137);
+        
+    
+            var icon_0e9226c4bb4db120a6a7ce8c29eb63b4 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "cutlery",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_be2039a490bbfffb5a93c2fb5528772f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f6b8b29609aa9abe32a8e0e177fbf4d2 = $(`<div id="html_f6b8b29609aa9abe32a8e0e177fbf4d2" style="width: 100.0%; height: 100.0%;"><b>Le Petit Marché</b><br>restaurant - 25 euros</div>`)[0];
+                popup_be2039a490bbfffb5a93c2fb5528772f.setContent(html_f6b8b29609aa9abe32a8e0e177fbf4d2);
+            
+        
+
+        marker_7da4e84ef6d175f4078e1d8784d09b8c.bindPopup(popup_be2039a490bbfffb5a93c2fb5528772f)
+        ;
+
+        
+    
+    
+            marker_7da4e84ef6d175f4078e1d8784d09b8c.bindTooltip(
+                `<div>
+                     Le Petit Marché
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_7da4e84ef6d175f4078e1d8784d09b8c.setIcon(icon_0e9226c4bb4db120a6a7ce8c29eb63b4);
+            
+    
+            var marker_13f773256467aa21d433674def10bd8f = L.marker(
+                [48.8570374, 2.3118779],
+                {
+}
+            ).addTo(map_7df592c9794ceda5a3f4c05f9d50b137);
+        
+    
+            var icon_77d835ef434d4ed251abb57309f2ea4f = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "camera",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_638009d0eba59c9fce6f9dca01e2f42b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_00bf927c78324cd487939e6d207f2bfb = $(`<div id="html_00bf927c78324cd487939e6d207f2bfb" style="width: 100.0%; height: 100.0%;"><b>Musée de l'Armée</b><br>museum</div>`)[0];
+                popup_638009d0eba59c9fce6f9dca01e2f42b.setContent(html_00bf927c78324cd487939e6d207f2bfb);
+            
+        
+
+        marker_13f773256467aa21d433674def10bd8f.bindPopup(popup_638009d0eba59c9fce6f9dca01e2f42b)
+        ;
+
+        
+    
+    
+            marker_13f773256467aa21d433674def10bd8f.bindTooltip(
+                `<div>
+                     Musée de l'Armée
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_13f773256467aa21d433674def10bd8f.setIcon(icon_77d835ef434d4ed251abb57309f2ea4f);
+            
+    
+            var marker_6f19bb32e459e9d3d90ab0fbfec37cc6 = L.marker(
+                [48.8534015, 2.3487885],
+                {
+}
+            ).addTo(map_7df592c9794ceda5a3f4c05f9d50b137);
+        
+    
+            var icon_32cc51049b89dee23edccb98e273f56f = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "camera",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_756c5d0b5e3a891c4f155b1346ed921b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1eabdb65a575d0bae53e819341118db2 = $(`<div id="html_1eabdb65a575d0bae53e819341118db2" style="width: 100.0%; height: 100.0%;"><b>Point zéro des Routes de France</b><br>attraction</div>`)[0];
+                popup_756c5d0b5e3a891c4f155b1346ed921b.setContent(html_1eabdb65a575d0bae53e819341118db2);
+            
+        
+
+        marker_6f19bb32e459e9d3d90ab0fbfec37cc6.bindPopup(popup_756c5d0b5e3a891c4f155b1346ed921b)
+        ;
+
+        
+    
+    
+            marker_6f19bb32e459e9d3d90ab0fbfec37cc6.bindTooltip(
+                `<div>
+                     Point zéro des Routes de France
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_6f19bb32e459e9d3d90ab0fbfec37cc6.setIcon(icon_32cc51049b89dee23edccb98e273f56f);
+            
+    
+            var marker_d06f78fd4c67aa377f2028f2d1c87c96 = L.marker(
+                [48.8091747, 2.3524371],
+                {
+}
+            ).addTo(map_7df592c9794ceda5a3f4c05f9d50b137);
+        
+    
+            var icon_a12884d02c42ad7b8f4118a44f3e99ae = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "camera",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_80a63bad0d44022c827f9a919a6d7976 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c3b984f0c2c00369be9d39c1f721b5b7 = $(`<div id="html_c3b984f0c2c00369be9d39c1f721b5b7" style="width: 100.0%; height: 100.0%;"><b>Musée de l'Assistance Publique Hôpitaux de Paris</b><br>museum</div>`)[0];
+                popup_80a63bad0d44022c827f9a919a6d7976.setContent(html_c3b984f0c2c00369be9d39c1f721b5b7);
+            
+        
+
+        marker_d06f78fd4c67aa377f2028f2d1c87c96.bindPopup(popup_80a63bad0d44022c827f9a919a6d7976)
+        ;
+
+        
+    
+    
+            marker_d06f78fd4c67aa377f2028f2d1c87c96.bindTooltip(
+                `<div>
+                     Musée de l'Assistance Publique Hôpitaux de Paris
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_d06f78fd4c67aa377f2028f2d1c87c96.setIcon(icon_a12884d02c42ad7b8f4118a44f3e99ae);
+            
+    
+            var marker_b78275ef9147633e11f77f3ed49a8c09 = L.marker(
+                [48.8631692, 2.3329513],
+                {
+}
+            ).addTo(map_7df592c9794ceda5a3f4c05f9d50b137);
+        
+    
+            var icon_360efc011a497b7608938fa4345c9aa5 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "camera",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_f39a1428afba98f546b8d6939af5a47e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0fe21ac6451b8beda22211c87364c2b3 = $(`<div id="html_0fe21ac6451b8beda22211c87364c2b3" style="width: 100.0%; height: 100.0%;"><b>Musée des Arts Décoratifs</b><br>museum</div>`)[0];
+                popup_f39a1428afba98f546b8d6939af5a47e.setContent(html_0fe21ac6451b8beda22211c87364c2b3);
+            
+        
+
+        marker_b78275ef9147633e11f77f3ed49a8c09.bindPopup(popup_f39a1428afba98f546b8d6939af5a47e)
+        ;
+
+        
+    
+    
+            marker_b78275ef9147633e11f77f3ed49a8c09.bindTooltip(
+                `<div>
+                     Musée des Arts Décoratifs
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_b78275ef9147633e11f77f3ed49a8c09.setIcon(icon_360efc011a497b7608938fa4345c9aa5);
+            
+    
+            var marker_6535d7683fa5b9a1b8cb7e3096a3743f = L.marker(
+                [48.8660977, 2.3554138],
+                {
+}
+            ).addTo(map_7df592c9794ceda5a3f4c05f9d50b137);
+        
+    
+            var icon_9b6a8f73d3b3bcc94ada9f801dd5b70f = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "camera",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_4e6db46ae7b8a89315be899b07e72ab0 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e44ef308a30f45afb26668a5652a2fdc = $(`<div id="html_e44ef308a30f45afb26668a5652a2fdc" style="width: 100.0%; height: 100.0%;"><b>Musée des Arts et Métiers</b><br>museum</div>`)[0];
+                popup_4e6db46ae7b8a89315be899b07e72ab0.setContent(html_e44ef308a30f45afb26668a5652a2fdc);
+            
+        
+
+        marker_6535d7683fa5b9a1b8cb7e3096a3743f.bindPopup(popup_4e6db46ae7b8a89315be899b07e72ab0)
+        ;
+
+        
+    
+    
+            marker_6535d7683fa5b9a1b8cb7e3096a3743f.bindTooltip(
+                `<div>
+                     Musée des Arts et Métiers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_6535d7683fa5b9a1b8cb7e3096a3743f.setIcon(icon_9b6a8f73d3b3bcc94ada9f801dd5b70f);
+            
+    
+            var marker_71bc394369e9fdd10d7123a1cd9bcbae = L.marker(
+                [48.8778955, 2.3345468],
+                {
+}
+            ).addTo(map_7df592c9794ceda5a3f4c05f9d50b137);
+        
+    
+            var icon_9d4b6fd2cfcdc8d221da85487bc3c698 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "camera",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_307934068932b5dab8a61cd7da7e2e93 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_28a1929bb1f422e425f4ab69f5353301 = $(`<div id="html_28a1929bb1f422e425f4ab69f5353301" style="width: 100.0%; height: 100.0%;"><b>Musée national Gustave Moreau</b><br>museum</div>`)[0];
+                popup_307934068932b5dab8a61cd7da7e2e93.setContent(html_28a1929bb1f422e425f4ab69f5353301);
+            
+        
+
+        marker_71bc394369e9fdd10d7123a1cd9bcbae.bindPopup(popup_307934068932b5dab8a61cd7da7e2e93)
+        ;
+
+        
+    
+    
+            marker_71bc394369e9fdd10d7123a1cd9bcbae.bindTooltip(
+                `<div>
+                     Musée national Gustave Moreau
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_71bc394369e9fdd10d7123a1cd9bcbae.setIcon(icon_9d4b6fd2cfcdc8d221da85487bc3c698);
+            
+    
+            var marker_b8d19c1c340861eb570e42a3b3357e01 = L.marker(
+                [48.8718365, 2.3420974],
+                {
+}
+            ).addTo(map_7df592c9794ceda5a3f4c05f9d50b137);
+        
+    
+            var icon_c899ad8ed4e049afa72824cd33cfec25 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "camera",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_c3c205cebac3da9927b7d44a25649954 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7591a7bc9027484116478dc3867b13f1 = $(`<div id="html_7591a7bc9027484116478dc3867b13f1" style="width: 100.0%; height: 100.0%;"><b>Musée Grévin</b><br>museum</div>`)[0];
+                popup_c3c205cebac3da9927b7d44a25649954.setContent(html_7591a7bc9027484116478dc3867b13f1);
+            
+        
+
+        marker_b8d19c1c340861eb570e42a3b3357e01.bindPopup(popup_c3c205cebac3da9927b7d44a25649954)
+        ;
+
+        
+    
+    
+            marker_b8d19c1c340861eb570e42a3b3357e01.bindTooltip(
+                `<div>
+                     Musée Grévin
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_b8d19c1c340861eb570e42a3b3357e01.setIcon(icon_c899ad8ed4e049afa72824cd33cfec25);
+            
+    
+            var marker_4a8f8b267385dddee0628e878c377bdb = L.marker(
+                [48.8662368, 2.3817367],
+                {
+}
+            ).addTo(map_7df592c9794ceda5a3f4c05f9d50b137);
+        
+    
+            var icon_4bf91fcb3c860bbfbae0faaba05ba579 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "camera",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_f5c92c3d42411cfd855ee962a4c11cdf = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_34df196afe6c0d8f9f5364431c7bb84a = $(`<div id="html_34df196afe6c0d8f9f5364431c7bb84a" style="width: 100.0%; height: 100.0%;"><b>Musée Edith Piaf</b><br>museum</div>`)[0];
+                popup_f5c92c3d42411cfd855ee962a4c11cdf.setContent(html_34df196afe6c0d8f9f5364431c7bb84a);
+            
+        
+
+        marker_4a8f8b267385dddee0628e878c377bdb.bindPopup(popup_f5c92c3d42411cfd855ee962a4c11cdf)
+        ;
+
+        
+    
+    
+            marker_4a8f8b267385dddee0628e878c377bdb.bindTooltip(
+                `<div>
+                     Musée Edith Piaf
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_4a8f8b267385dddee0628e878c377bdb.setIcon(icon_4bf91fcb3c860bbfbae0faaba05ba579);
+            
+</script>
+</html>
