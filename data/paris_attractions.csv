@@ -1,0 +1,26 @@
+OSM_ID,Nom,Type,Latitude,Longitude,Payant,Prix_Estime
+130102845,Musée de l'Armée,museum,48.8570374,2.3118779,Non,0
+191031796,Point zéro des Routes de France,attraction,48.8534015,2.3487885,Non,0
+237003117,Musée de l'Assistance Publique Hôpitaux de Paris,museum,48.8091747,2.3524371,Non,0
+247584452,Musée des Arts Décoratifs,museum,48.8631692,2.3329513,Non,0
+247618453,Musée des Arts et Métiers,museum,48.8660977,2.3554138,Oui,12
+251318666,Musée national Gustave Moreau,museum,48.8778955,2.3345468,Non,0
+251851363,Musée Grévin,museum,48.8718365,2.3420974,Oui,12
+252211317,Musée Edith Piaf,museum,48.8662368,2.3817367,Oui,12
+252970813,Espace Dali,museum,48.88648,2.3399022,Non,0
+254033221,Maison de Victor Hugo,museum,48.854799,2.3661358,Non,0
+299730585,Vedettes de Paris,attraction,48.8588633,2.2918544,Non,0
+323911913,Maison Européenne de la Photographie,museum,48.8551205,2.3589562,Oui,12
+326372977,Robinier du square René Viviani,attraction,48.8521855,2.3472903,Non,0
+411633545,Place du Carrousel,attraction,48.861633,2.3340447,Non,0
+428054194,Folie Titon,monument,48.8505273,2.3858439,Non,0
+493870538,Catacombes de Paris,museum,48.8337439,2.3322925,Oui,12
+530585154,Fontaine Cuvier,attraction,48.8439963,2.3550311,Non,0
+681283199,Le Petit Bouillon Pharamond,attraction,48.8630052,2.3485011,Non,0
+782601793,Fontaine Médicis,attraction,48.8480587,2.3392944,Non,0
+910390736,Conciergerie,museum,48.8559492,2.3460263,Oui,12
+968153548,Brasserie Bofinger,attraction,48.8539095,2.3680433,Non,0
+975987576,Musée du Vin,museum,48.8575222,2.284569,Oui,12
+977193507,Renard des Steppes,attraction,48.8453955,2.3614522,Non,0
+977193689,Takin,attraction,48.8449433,2.3611035,Non,0
+977193735,Markhor,attraction,48.8455992,2.3601919,Non,0
